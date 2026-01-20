@@ -1,0 +1,15 @@
+D:\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.exe.config
+D:\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.exe
+D:\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.pdb
+D:\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\appIntegracaoUML.csproj.AssemblyReference.cache
+D:\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\appIntegracaoUML.csproj.CoreCompileInputs.cache
+D:\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\AulaUML.exe
+D:\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\AulaUML.pdb
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.exe.config
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.exe
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\bin\Debug\AulaUML.pdb
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\appIntegracaoUML.csproj.AssemblyReference.cache
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\AulaUML.exe.config
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\appIntegracaoUML.csproj.CoreCompileInputs.cache
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\AulaUML.exe
+C:\Users\passo\Downloads\UNIP\Presencial\AulaUML04.09.25\AulaUML\AulaUML\obj\Debug\AulaUML.pdb
